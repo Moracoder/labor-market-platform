@@ -1,0 +1,16 @@
+﻿# Contrato (schema_version: 1):
+# schema_version · int
+# domain          · debe coincidir con el archivo (fuentes)
+# meta            · metadatos legibles por humanos
+# rules           · cada ítem debe tener al menos id, enabled, severity
+# assertions      · definición específica del motor
+
+schema_version: 1
+domain: fuentes
+
+meta:
+  title: Reglas de calidad · fuentes
+  notes:
+    - Añadir reglas reales bajo rules y enlazarlas en business_rules_validator.
+
+rules: []

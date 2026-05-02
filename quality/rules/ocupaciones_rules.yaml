@@ -1,0 +1,11 @@
+﻿
+
+schema_version: 1
+domain: ocupaciones
+
+meta:
+  title: Reglas de calidad · ocupaciones
+  notes:
+    - Añadir reglas reales bajo rules y enlazarlas en business_rules_validator.
+
+rules: []

@@ -1,0 +1,1 @@
+﻿"""competencia domain module."""

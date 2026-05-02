@@ -1,0 +1,13 @@
+{
+  "description": "Expected warehouse logical schema skeleton for tests.",
+  "dimensions": [
+    "dim_fuente",
+    "dim_competencia",
+    "dim_ocupacion",
+    "dim_area"
+  ],
+  "facts": [
+    "fact_ocupacion_competencia",
+    "fact_tendencia_competencia"
+  ]
+}
